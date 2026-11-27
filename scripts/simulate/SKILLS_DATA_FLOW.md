@@ -254,7 +254,7 @@ snapshot can't show all of them under load:
 ## File map
 
 ```
-mgt449-milestone03-Group-10/
+mahant-exports-ai-desk/
 ├── scripts/simulate/
 │   ├── tick.py                ← simulator (--reset / --daily / --weekly / --days / --snapshot / --load / --status)
 │   ├── make_scenarios.py      ← builds the 3 named snapshots

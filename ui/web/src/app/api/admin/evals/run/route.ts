@@ -9,12 +9,14 @@
  */
 
 import { spawn } from 'node:child_process';
+import path from 'node:path';
 import { NextResponse } from 'next/server';
 import { requireLoggedInAdmin } from '@/lib/adminGuard';
 import { hasPermission } from '@/lib/permissions';
 
-const DEFAULT_M3_REPO =
-  '/Users/lucifer/Desktop/MSBA/Spring/Gen AI/mgt449-milestone03-Group-10';
+// The Python side (scripts/, data/, tests/) lives at this repository's root;
+// the web app runs from ui/web, two levels below it. M3_REPO_PATH overrides.
+const DEFAULT_M3_REPO = path.resolve(process.cwd(), '..', '..');
 
 const VALID_SUITES = new Set(['triage', 'repricing', 'clv', 'memo', 'opportunities']);
 

@@ -70,7 +70,7 @@ and the simulator leaves them untouched.
 ## 3 · Using the simulator
 
 ```bash
-cd mgt449-milestone03-Group-10
+cd mahant-exports-ai-desk
 
 # Reset to the frozen baseline (clears the sim clock too)
 python3 scripts/simulate/tick.py --reset
